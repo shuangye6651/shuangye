@@ -1,0 +1,12 @@
+2025-10-26 19:56:02,459 INFO  [main] c.h.j.learn.controller.AppMain [] - Starting AppMain using Java 1.8.0_381 on shuangye with PID 1492 (D:\java\java-learn\java-learn-controller\target\classes started by 75931 in D:\java\java-learn)
+2025-10-26 19:56:02,459 INFO  [main] c.h.j.learn.controller.AppMain [] - The following profiles are active: development
+2025-10-26 19:56:03,188 INFO  [main] o.s.b.w.e.tomcat.TomcatWebServer [] - Tomcat initialized with port(s): 8091 (http)
+2025-10-26 19:56:03,199 INFO  [main] o.a.c.http11.Http11NioProtocol [] - Initializing ProtocolHandler ["http-nio-8091"]
+2025-10-26 19:56:03,201 INFO  [main] o.a.c.core.StandardService [] - Starting service [Tomcat]
+2025-10-26 19:56:03,201 INFO  [main] o.a.catalina.core.StandardEngine [] - Starting Servlet engine: [Apache Tomcat/9.0.55]
+2025-10-26 19:56:03,315 INFO  [main] o.a.c.c.C.[.[localhost].[/] [] - Initializing Spring embedded WebApplicationContext
+2025-10-26 19:56:03,315 INFO  [main] o.s.b.w.s.c.ServletWebServerApplicationContext [] - Root WebApplicationContext: initialization completed in 789 ms
+2025-10-26 19:56:03,634 INFO  [main] o.a.c.http11.Http11NioProtocol [] - Starting ProtocolHandler ["http-nio-8091"]
+2025-10-26 19:56:03,647 INFO  [main] o.s.b.w.e.tomcat.TomcatWebServer [] - Tomcat started on port(s): 8091 (http) with context path ''
+2025-10-26 19:56:03,662 INFO  [main] c.h.j.learn.controller.AppMain [] - Started AppMain in 1.563 seconds (JVM running for 3.644)
+2025-10-26 19:56:03,663 INFO  [main] c.h.j.learn.controller.AppMain [] - 我在这测试一下
